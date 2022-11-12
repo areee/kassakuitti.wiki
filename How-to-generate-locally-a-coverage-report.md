@@ -20,7 +20,7 @@ open coverage/html/index.html
 
 ## VS Code extensions for viewing the coverage report
 
-- [Flutter Coverage](https://marketplace.visualstudio.com/items?itemName=Flutterando.flutter-coverage) (it seems not to work perfectly with Dart project)
+- [Flutter Coverage](https://marketplace.visualstudio.com/items?itemName=Flutterando.flutter-coverage) (it seems not to work perfectly with a Dart project)
 - [Coverage Gutters](https://marketplace.visualstudio.com/items?itemName=ryanluker.vscode-coverage-gutters)
 
 
